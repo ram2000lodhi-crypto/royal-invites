@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import { ArrowRight, Menu, X, Heart, Sparkles, CalendarDays, MapPin, Music2, Play, Check, Instagram, MessageCircle, ChevronDown } from 'lucide-react';
+import { ArrowRight, Menu, X, Heart, Sparkles, CalendarDays, MapPin, Music2, Play, Check, Camera as Instagram, MessageCircle, ChevronDown } from 'lucide-react';
 import './style.css';
 
 const templates = [
